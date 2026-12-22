@@ -1,0 +1,28 @@
+{
+  "name": "dupesweep",
+  "version": "1.0.0",
+  "description": "Find duplicate files by content hash and clean them up safely.",
+  "type": "module",
+  "bin": {
+    "dupesweep": "bin/dupesweep.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "duplicates",
+    "disk-usage",
+    "cleanup",
+    "cli"
+  ],
+  "license": "MIT"
+}
